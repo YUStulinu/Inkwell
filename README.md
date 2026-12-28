@@ -26,6 +26,8 @@ The cast is drawn first, so you can approve how everybody looks:
 
 To print: [The Last Cookie](docs/cookie.pdf), [Luna and the Dark](docs/luna-and-the-dark.pdf), [Monday Deploy](docs/monday-deploy.pdf) (PDF).
 
+**Choosing paper.** The Last Cookie and Luna and the Dark each fill one portrait A4 page. Monday Deploy is a wide strip (297 x 117 mm). For the strip, choose landscape and fit the page to the printable area to keep all four panels on one sheet.
+
 ## What you get
 
 - Comic pages for A4 or Letter, comic strips, webtoons 800 pixels wide and square panels for social posts. One script gives all of them.
@@ -89,3 +91,5 @@ No. It draws coloured or black and white cartoons that read from left to right.
 ## About this repository
 
 It shows what the skill makes. The skill itself, with its instructions and its programs, is in the download from the stores above.
+
+Documentation coordination and [print guide](https://github.com/YUStulinu/Inkwell/commit/1fd2b246400359ac5e688870b697f0da8daf2056) by [@codex](https://github.com/codex).
