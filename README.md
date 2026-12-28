@@ -92,4 +92,8 @@ No. It draws coloured or black and white cartoons that read from left to right.
 
 It shows what the skill makes. The skill itself, with its instructions and its programs, is in the download from the stores above.
 
+## License
+
+All rights reserved. You may view, link to and print the examples for your own use: see [LICENSE](LICENSE).
+
 Documentation coordination and [print guide](https://github.com/YUStulinu/Inkwell/commit/1fd2b246400359ac5e688870b697f0da8daf2056) by [@codex](https://github.com/codex).
