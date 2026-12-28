@@ -4,7 +4,7 @@
 
 Inkwell is a skill for AI agents. You tell your agent a story, a joke or a lesson, and it hands you the finished comic. A script on your computer draws it, with no image AI and no API key, so a character looks the same in every panel and every word is spelled right.
 
-> **Get it.** [Comic Maker: Comic Strips & Webtoons from Your Story](https://agensi.io/skills/comic-maker-comic-strips-webtoons-from-your-story) on Agensi, $5. Also on [Payhip](https://payhip.com/b/jwq0S) and [Gumroad](https://iustinprodan.gumroad.com/l/blpek). It works with Claude Code, Codex, Cursor and other agents that read `SKILL.md`.
+> **Get it.** [Comic Maker: Comic Strips & Webtoons from Your Story](https://agensi.io/skills/comic-maker-comic-strips-webtoons-from-your-story) on Agensi, $5. Also on [Payhip](https://payhip.com/b/jwq0S) and [Gumroad](https://iustinprodan.gumroad.com/l/blpek). In review on [AgentAlley](https://agentalley.io/creators/Iustin%20Prodan/). It works with Claude Code, Codex, Cursor and other agents that read `SKILL.md`.
 
 [Watch the 46-second demo](docs/demo.webm)
 
@@ -25,8 +25,6 @@ The cast is drawn first, so you can approve how everybody looks:
 ![A strip about a first contact](docs/first-contact.png)
 
 To print: [The Last Cookie](docs/cookie.pdf), [Luna and the Dark](docs/luna-and-the-dark.pdf), [Monday Deploy](docs/monday-deploy.pdf) (PDF).
-
-**Choosing paper.** The Last Cookie and Luna and the Dark each fill one portrait A4 page. Monday Deploy is a wide strip (297 x 117 mm). For the strip, choose landscape and fit the page to the printable area to keep all four panels on one sheet.
 
 ## What you get
 
@@ -91,5 +89,3 @@ No. It draws coloured or black and white cartoons that read from left to right.
 ## About this repository
 
 It shows what the skill makes. The skill itself, with its instructions and its programs, is in the download from the stores above.
-
-Documentation coordination and [print guide](https://github.com/YUStulinu/Inkwell/commit/1fd2b246400359ac5e688870b697f0da8daf2056) by [@codex](https://github.com/codex).
