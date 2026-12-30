@@ -4,7 +4,9 @@
 
 Inkwell is a skill for AI agents. You tell your agent a story, a joke or a lesson, and it hands you the finished comic. A script on your computer draws it, with no image AI and no API key, so a character looks the same in every panel and every word is spelled right.
 
-> **Get it.** [Comic Maker: Comic Strips & Webtoons from Your Story](https://agensi.io/skills/comic-maker-comic-strips-webtoons-from-your-story) on Agensi, $5. Also on [Payhip](https://payhip.com/b/jwq0S) and [Gumroad](https://iustinprodan.gumroad.com/l/blpek). In review on [AgentAlley](https://agentalley.io/creators/Iustin%20Prodan/). It works with Claude Code, Codex, Cursor and other agents that read `SKILL.md`.
+> **Get it.** [Comic Maker: Comic Strips & Webtoons from Your Story](https://agensi.io/skills/comic-maker-comic-strips-webtoons-from-your-story) on Agensi, $5. Also on [Payhip](https://payhip.com/b/jwq0S) and [Gumroad](https://iustinprodan.gumroad.com/l/blpek). My other skills are on [AgentAlley](https://agentalley.io/creators/Iustin%20Prodan/). It works with Claude Code, Codex, Cursor and other agents that read `SKILL.md`.
+
+> **Try it free.** [Inkwell Lite](https://agensi.io/skills/free-comic-strip-maker-up-to-4-panels-from-your-story) makes one strip of up to four panels from a small kit. Instructions only, no program.
 
 [Watch the 46-second demo](docs/demo.webm)
 
